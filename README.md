@@ -37,6 +37,10 @@ Zener diode – The diodes, which are designed to operate in the breakdown regio
 11.	Graph is drawn between Vr and Ir.
 12.	The reverse conduction region is extended to meet at a point. The value at this point is Vrb.
 
+## OUTPUT
+<img width="1200" height="1600" alt="36b0bf5f-b693-4105-abf8-0ec9df914d76" src="https://github.com/user-attachments/assets/a2c05166-c344-4f30-9f20-4d4fb3982523" />
+
+
 ## Observation Table
 <img width="988" height="1280" alt="WhatsApp Image 2026-12-10 at 19 26 26" src="https://github.com/user-attachments/assets/39971fe2-951c-4c67-bd73-2bca37c5e270" />
 
