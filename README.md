@@ -45,14 +45,11 @@ Zener diode – The diodes, which are designed to operate in the breakdown regio
 <img width="988" height="1280" alt="WhatsApp Image 2026-12-10 at 19 26 26" src="https://github.com/user-attachments/assets/39971fe2-951c-4c67-bd73-2bca37c5e270" />
 
 ## Formula
-1. Forward Resistance:  RF = ΔVF / ΔIF  (Ω)
-2. Reverse Resistance:  RR = ΔVR / ΔIR  (Ω)
+<img width="521" height="292" alt="image" src="https://github.com/user-attachments/assets/ab00bed3-5dd5-4ce5-9d49-c042c49b2a02" />
+
 
 ## Calculation
-1. Forward Resistance:
-RF = [(0.74 − 0.73) / (3.30 − 2.53)] × 10³ ≈ 12 Ω
-2. Reverse Resistance:
- RR = [(5.12 − 5.11) / (1.87 − 1.37)] × 10³ = 20 Ω
+<img width="551" height="721" alt="image" src="https://github.com/user-attachments/assets/a25ae7d8-945c-42fb-a0e2-e404ff967935" />
 
 ## Result
 Thus the Zener diode characteristics were studied.
